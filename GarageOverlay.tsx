@@ -8,7 +8,7 @@ import {
   Lock,
   Play,
 } from 'lucide-react';
-import { CAR_CATALOG } from '../game/constants';
+import { CAR_CATALOG } from './game/constants';
 
 interface GarageOverlayProps {
   viewedCarId: string;
