@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { GameOverOverlay } from './components/GameOverOverlay';
+import { GameOverOverlay } from './GameOverOverlay';
 import { GarageOverlay } from './components/GarageOverlay';
 import { HUD } from './components/HUD';
 import { LeaderboardModal } from './components/LeaderboardModal';
