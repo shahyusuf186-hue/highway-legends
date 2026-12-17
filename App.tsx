@@ -1,13 +1,13 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { GameOverOverlay } from './GameOverOverlay';
 import { GarageOverlay } from './GarageOverlay';
-import { HUD } from './components/HUD';
-import { LeaderboardModal } from './components/LeaderboardModal';
-import { PauseOverlay } from './components/PauseOverlay';
-import { StartMenu } from './components/StartMenu';
-import { CAR_CATALOG, getCarSpec } from './game/constants';
-import { HighwayEngine } from './game/HighwayEngine';
-import { loadSaveData, persistSaveData, recordRunInSave } from './game/storage';
+import { HUD } from './HUD';
+import { LeaderboardModal } from './LeaderboardModal';
+import { PauseOverlay } from './PauseOverlay';
+import { StartMenu } from './StartMenu';
+import { CAR_CATALOG, getCarSpec } from './constants';
+import { HighwayEngine } from './HighwayEngine';
+import { loadSaveData, persistSaveData, recordRunInSave } from './storage';
 import {
   GamePhase,
   HudListener,
@@ -16,7 +16,7 @@ import {
   SaveData,
   TimeOfDay,
   TouchSteerHandlers,
-} from './game/types';
+} from './types';
 
 const NOOP = () => {};
 const KEY_LEFT_ON: Partial<InputState> = { left: true };
